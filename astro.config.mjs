@@ -43,6 +43,8 @@ export default defineConfig({
 					items: [
 						{ label: 'Managing Releases', slug: 'releases/managing-releases' },
 						{ label: 'Tracks', slug: 'releases/tracks' },
+						{ label: 'Delivery Pack & Share Links', slug: 'releases/delivery-pack' },
+						{ label: 'Artist Sign-Off & Intake', slug: 'releases/artist-sign-off' },
 						{ label: 'Tasks & Checklists', slug: 'releases/tasks' },
 						{ label: 'Marketing Planner', slug: 'releases/marketing' },
 						{ label: 'Assets & Files', slug: 'releases/assets' },
