@@ -6,7 +6,7 @@ description: Batch-generate branded royalty statements for all your artists, del
 When royalties come in from your distributors, artist statements are how you close the loop. Instead of generating payout info release by release, statements roll up everything an artist earned across your entire catalogue for a given date range -- then package it into a branded PDF you can email directly from ReleaseLoop.
 
 :::note
-Lifetime seats include unlimited statements and custom branding (your logo, colours, and terms).
+**Solo** includes 3 artist statements per quarter. **Label**, **Label Pro**, and grandfathered full-access lifetime workspaces include unlimited statements, the Artist Portal, and custom statement branding (your logo, colours, and terms).
 :::
 
 ## Overview
@@ -17,7 +17,7 @@ The Statements tab (within Royalties) lets you:
 - **Review and edit** each draft before sending
 - **Send branded PDFs** by email, with a link to the artist's personal portal
 - **Track payment status** and send payment confirmation emails when you mark statements as paid
-- **Customise branding** so statements look like they came from your label, not generic software. Lifetime seats include this.
+- **Customise branding** so statements look like they came from your label, not generic software. Included on Label, Label Pro, and grandfathered lifetime plans.
 
 ## Setting up branding
 

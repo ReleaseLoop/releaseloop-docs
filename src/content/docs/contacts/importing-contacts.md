@@ -48,11 +48,11 @@ The preview shows exactly how many rows will import, how many were skipped as du
 
 ## Plan limits
 
-Imports respect your plan's [contact limit](/contacts/managing-contacts/#plan-limits). Lifetime seats have no contact cap. On an older tiered plan that still has a cap, a file that is larger than the remaining space imports what will fit and leaves the rest out. The preview tells you how many were deferred. Raise the limit from Billing, then run the import again. Rows already imported are skipped as duplicates.
+Imports respect your plan's [contact limit](/contacts/managing-contacts/#plan-limits) (250 on Solo, 2,500 on Label, Unlimited on Label Pro and grandfathered full-access lifetime workspaces). When a file is larger than the remaining room on your plan, ReleaseLoop imports what fits and leaves the rest out. The preview tells you how many rows were deferred. Upgrade your plan from Billing, then run the import again. Rows already imported are skipped as duplicates.
 
 ## Tips
 
 - Export from your spreadsheet tool as CSV -- avoid pasting data into the file by hand
 - Include a header row; the importer uses it to suggest column mappings
 - Keep one contact per row
-- If a tiered plan is close to its contact limit, trim the file or raise the limit first so nothing is left behind
+- If your plan is close to its contact limit, trim the file or upgrade first so nothing is left behind

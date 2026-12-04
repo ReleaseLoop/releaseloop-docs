@@ -6,7 +6,7 @@ description: Stop reinventing the wheel. Create reusable rollout plans so every 
 Templates let you define your rollout playbook once and apply it to every release. Whether it is a 6-week single campaign or a 3-month album cycle, you build the plan one time and reuse it across your entire catalog.
 
 :::note
-Lifetime seats include release templates. The Templates page itself does not show a plan lock.
+Custom release templates are included on **Label** and **Label Pro** (as well as during the 14-day trial and on grandfathered lifetime workspaces). Solo workspaces can use the built-in default template.
 :::
 
 ## Why templates matter

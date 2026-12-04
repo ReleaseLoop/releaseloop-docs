@@ -64,9 +64,9 @@ From **Settings**, then **Team**, the workspace owner can:
 
 ## Seat limits
 
-Each lifetime seat ($49, one time) is one team member. The workspace can have as many members as the seats you have bought.
+Included team seats depend on your plan: **1** on Solo, **5** on Label, and **15** on Label Pro (plus grandfathered lifetime seats on existing lifetime accounts). Active SaaS workspaces can add Extra Team Seat add-ons ($10/mo or $100/yr each) from **Billing**.
 
-When every seat is in use, **Invite Member** stays visible to the owner but shows **Team Member Limit Reached**, with a link to **Add more seats** on Billing. See [Plans & Pricing](/billing/plans/).
+When every seat is in use, **Invite Member** stays visible to the owner but shows **Team Member Limit Reached**, with a link to upgrade or add seats on Billing. See [Plans & Pricing](/billing/plans/).
 
 ## Joining via invitation
 

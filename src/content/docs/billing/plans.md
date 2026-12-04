@@ -1,61 +1,64 @@
 ---
 title: Plans & Pricing
-description: Lifetime access to ReleaseLoop for $49 per seat. Pay once, choose how many seats you need, and get every feature.
+description: Choose Solo ($29/mo), Label ($69/mo), or Label Pro ($149/mo), or lock in 40% off forever on Annual plans with the Founding Label Offer.
 ---
 
-ReleaseLoop is a lifetime purchase. A seat is **$49**, paid once. You choose how many seats the workspace needs, and each seat unlocks the full plan. New workspaces do not get a monthly bill.
+ReleaseLoop uses recurring monthly and annual subscriptions scaled to your roster and team: **Solo**, **Label**, and **Label Pro**. Annual billing saves 2 months compared to paying monthly, and the **Founding Label Offer** locks **40% off forever** on annual plans for the first 50 workspaces.
 
-Every new workspace starts with **14 days of full access**. Sign-up asks for your name, email, and password. It does not ask for a card. The trial starts when the workspace is created. During those 14 days the workspace has the full plan, including unlimited storage. When the trial ends, the workspace owner buys lifetime seats from the **Billing** page. After that purchase, storage is 1 GB per seat. [Storage packs](#storage-packs) add more on top of that.
+Every new workspace starts with **14 days of full access**. Sign-up asks for your name, email, and password and does not require a credit card. During those 14 days, the workspace has access to every feature with unlimited storage. When the trial ends, the workspace owner picks a plan on the **Billing** page.
 
-## What a lifetime seat includes
+## Comparing plans
 
-| | Lifetime access |
-|---|---|
-| **Price** | $49 per seat, one time |
-| **Seats per checkout** | Up to 50 |
-| **Releases** | Unlimited |
-| **Artists** | Unlimited |
-| **Contacts** | Unlimited |
-| **EPKs** | Unlimited |
-| **Storage** | 1 GB per seat |
+| Feature | Solo | Label *(Most Popular)* | Label Pro |
+|---|---|---|---|
+| **Best for** | Self-releasing artists & solo managers | Independent labels managing a full roster | Larger catalogs, agencies & multi-imprint labels |
+| **Monthly** | $29/mo | $69/mo | $149/mo |
+| **Annual** *(2 months free)* | $290/yr ($24.17/mo) | $690/yr ($57.50/mo) | $1,490/yr ($124.17/mo) |
+| **Founding Annual (40% off forever)** | $174/yr ($14.50/mo) | $414/yr ($34.50/mo) | $894/yr ($74.50/mo) |
+| **Team seats** | 1 | 5 | 15 |
+| **Artists** | 5 | 50 | Unlimited |
+| **Releases** | 25 | 250 | Unlimited |
+| **Contacts** | 250 | 2,500 | Unlimited |
+| **Public EPKs** | 5 | 50 | Unlimited |
+| **Storage** | 5 GB | 50 GB | 250 GB |
+| **Max file size** | 500 MB | 5 GB | 5 GB |
+| **Artist statements** | 3 per quarter | Unlimited + Artist Portal + Custom branding | Unlimited + Artist Portal + Custom branding |
+| **Royalty CSV imports** | Not included | Included | Included |
+| **Payout statements & tracking** | Not included | Not included | Included |
+| **Release templates** | Default template | Custom templates | Custom templates |
+| **Google Drive integration** | Not included | Included | Included |
+| **AI assistants (MCP)** | Not included | Included | Included |
+| **Priority support** | Standard | Standard | Included |
 
-The Billing page multiplies the seat price by the number you choose. Three seats are $147. One seat is one team member.
+Every paid plan includes release planning, tasks and checklists, calendar feeds, two-way Artist Sign-Off and asset intake, shareable Delivery Packs, public EPKs, budget tracking, and the marketing planner.
 
-The seat panel lists what the purchase unlocks:
+## Founding Label Offer
 
-- Unlimited releases, artists, and contacts
-- Unlimited EPKs and artist statements
-- Royalty imports and payout statements
-- Release templates and Google Drive
-- Marketing planner and budget tracking
-- 1 GB storage included per seat
+The first **50 workspaces** to subscribe on an annual plan lock in **40% off forever**:
 
-The full plan also includes task checklists, the calendar, activity history, and custom statement branding.
+- **Solo Annual**: **$174/yr** ($14.50/mo, regular $290/yr)
+- **Label Annual**: **$414/yr** ($34.50/mo, regular $690/yr)
+- **Label Pro Annual**: **$894/yr** ($74.50/mo, regular $1,490/yr)
 
-## Buying seats
+Billing shows the live remaining spot count when Founding pricing is available and applies the discount automatically when you switch the billing toggle to **Annual** and check out.
 
-On **Billing**, a workspace that does not already have lifetime seats sees **Lifetime access: $49 per seat**. The picker starts at the current team size, and **Get lifetime access** opens Stripe checkout. See [Managing Your Billing](/billing/subscription/).
+## Add-ons
 
-You can buy more seats later from **Add seats**. Each checkout can include up to 50 seats.
+Active **Solo**, **Label**, and **Label Pro** workspaces can add extra capacity anytime from the **Add-ons** section on Billing, billed on the same monthly or annual cycle as the plan:
 
-If the workspace still has a monthly subscription, the first lifetime seat purchase cancels that Stripe subscription as part of switching the workspace to lifetime access.
+| Add-on | Monthly | Annual |
+|---|---|---|
+| **Extra Team Seat** | $10/mo | $100/yr |
+| **+100 GB Audio Storage** | $15/mo | $150/yr |
 
-## Storage packs
+## Grandfathered lifetime plans {#storage-packs}
 
-A storage pack is **10 GB** for **$19**, paid once. Purchased storage is added on top of the 1 GB included with each lifetime seat. On an older tiered plan it is added on top of that plan's included storage.
+Self-serve lifetime seats ($49 per seat) and older tiered lifetime deals are no longer sold to new workspaces. Existing lifetime workspaces keep their full grandfathered plan, included seats, and access:
 
-On **Billing** the card is titled **Add storage**, with the badge **One-time payment**. The description reads "Each pack adds 10GB for $19.00." The card shows **Pack size**, **Price per pack**, and **Total**. The quantity field is labeled **Packs**. One checkout can include up to 50 packs, and the total is $19 times that number. The button is **Buy storage**.
-
-Only the workspace owner can buy a pack. **Buy storage** is enabled when the workspace has active lifetime access. A trial, a locked workspace, or a monthly subscription still shows the card. **Buy storage** is disabled, and the note says "Storage packs are available once this workspace has active lifetime access."
-
-When a purchase is allowed, Billing also says how much the chosen packs add, and how much storage is already included with the plan. One pack on a 2-seat workspace reads "Adds 10GB to this workspace. 2GB is already included with the plan."
-
-See [Managing Your Billing](/billing/subscription/#adding-storage) for the steps.
-
-## Older tiered lifetime plans
-
-Workspaces that already own Solo Lifetime, Label Lifetime, or Agency / Pro Lifetime keep the plan they bought.
+- **Full-access lifetime seats** keep unlimited artists, releases, contacts, and EPKs, plus 1 GB of storage per seat.
+- **Older tiered lifetime plans** (Solo Lifetime, Label Lifetime, Agency / Pro Lifetime) keep their existing plan entitlements and limits.
+- **Legacy 10 GB storage packs** remain available on Billing for grandfathered lifetime workspaces at **$19 one time** per 10 GB pack (up to 50 packs per checkout), added on top of the workspace's included storage.
 
 ## Enterprise
 
-Need more than 50 seats? Talk to us about volume pricing, storage and onboarding for your operation. The Billing page does not show an Enterprise card. Email [support@releaseloop.com](mailto:support@releaseloop.com?subject=ReleaseLoop%20Enterprise).
+Need more than 15 seats, custom storage, or tailored onboarding for a distributor or large roster? Email [support@releaseloop.com](mailto:support@releaseloop.com?subject=ReleaseLoop%20Enterprise).

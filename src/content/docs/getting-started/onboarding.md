@@ -48,7 +48,7 @@ If you did not arrive from a plan link, you get three choices when they apply:
 
 **Go to Dashboard** finishes onboarding.
 
-If you started from a link to a specific lifetime plan, this step instead says the workspace is ready and the button is **Continue to your plan**.
+If you started from a link to a specific plan, this step instead says the workspace is ready and the button is **Continue to your plan**.
 
 ## After onboarding
 

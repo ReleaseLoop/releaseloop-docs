@@ -58,4 +58,4 @@ Contacts can be linked to specific releases, which ties your promo work directly
 
 ## Plan limits
 
-Lifetime access ($49 per seat) includes unlimited contacts. See [Plans & Pricing](/billing/plans/).
+Contact limits by plan: **250** on Solo, **2,500** on Label, and **Unlimited** on Label Pro (plus grandfathered full-access lifetime workspaces and during the 14-day trial). See [Plans & Pricing](/billing/plans/).
