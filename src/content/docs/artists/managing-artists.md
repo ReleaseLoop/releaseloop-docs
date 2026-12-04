@@ -94,4 +94,4 @@ Artists can be deleted from their detail page, but only if they have no linked r
 
 ## Plan limits
 
-Lifetime access ($49 per seat) includes unlimited artists. See [Plans & Pricing](/billing/plans/).
+Artist limits by plan: **5** on Solo, **50** on Label, and **Unlimited** on Label Pro (plus grandfathered full-access lifetime workspaces and during the 14-day trial). See [Plans & Pricing](/billing/plans/).
