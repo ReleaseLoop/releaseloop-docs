@@ -66,7 +66,7 @@ From **Settings**, then **Team**, the workspace owner can:
 
 Core ($99/yr) includes **2 team seats**, and extra team seats are **+$49/yr** each (prorated mid-year on your annual bill). White-Label includes **25 team seats**. External artists using Sign-Off, Asset Intake, or the Artist Portal and connected AI/MCP assistants are always free and never consume seats. Legacy lifetime workspaces retain their purchased seat allowance.
 
-When every seat is in use, **Invite Member** stays visible to the owner but shows **Team Member Limit Reached**, with a link to **Add more seats** on Billing. See [Plans & Pricing](/billing/plans/).
+When every seat is in use, **Invite Member** stays visible to the owner but shows **Team Member Limit Reached**, with a link to upgrade or add seats on Billing. See [Plans & Pricing](/billing/plans/).
 
 ## Joining via invitation
 

@@ -55,4 +55,4 @@ Imports respect your plan's [contact limit](/contacts/managing-contacts/#plan-li
 - Export from your spreadsheet tool as CSV -- avoid pasting data into the file by hand
 - Include a header row; the importer uses it to suggest column mappings
 - Keep one contact per row
-- If a tiered plan is close to its contact limit, trim the file or raise the limit first so nothing is left behind
+- If your plan is close to its contact limit, trim the file or upgrade first so nothing is left behind
