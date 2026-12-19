@@ -85,7 +85,7 @@ If you cancel a subscription, your workspace keeps access until the end of the c
 
 Workspaces that previously purchased a lifetime plan (per-seat lifetime, Solo Lifetime, Label Lifetime, or Agency / Pro Lifetime) keep their original promised entitlements permanently. Billing displays your grandfathered lifetime status, seat allowance, and storage allowance.
 
-Legacy lifetime plans do not include the **White-Label** tier. If a legacy lifetime workspace wants White-Label branding, custom domains, and custom email sending, the owner can subscribe to the White-Label plan from **Billing**.
+Legacy lifetime plans do not include the **White-Label** tier. To add or transition to White-Label branding, custom domains, and custom email sending without losing your grandfathered lifetime access, use **Contact support to add White-Label** from **Billing** and our team will set it up for your workspace.
 
 ### Legacy Monthly and Annual subscriptions
 
