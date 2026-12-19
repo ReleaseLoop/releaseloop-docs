@@ -6,7 +6,7 @@ description: Stop reinventing the wheel. Create reusable rollout plans so every 
 Templates let you define your rollout playbook once and apply it to every release. Whether it is a 6-week single campaign or a 3-month album cycle, you build the plan one time and reuse it across your entire catalog.
 
 :::note
-Lifetime seats include release templates. The Templates page itself does not show a plan lock.
+Core ($99/yr), White-Label, and the 14-day trial include custom release templates. The Templates page itself does not show a plan lock.
 :::
 
 ## Why templates matter

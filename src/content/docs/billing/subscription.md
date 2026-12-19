@@ -1,69 +1,92 @@
 ---
 title: Managing Your Billing
-description: Buy lifetime seats at $49 each, add seats or 10 GB storage packs later, and open the Stripe portal for an older monthly subscription.
+description: Subscribe to Core ($99/yr) or White-Label, manage prorated modular add-ons, download invoices, and manage grandfathered legacy plans.
 ---
 
-Billing is the **Billing** page in the sidebar. ReleaseLoop for a new workspace is a [lifetime purchase](/billing/plans/) at $49 per seat. You pay once.
+Billing is the **Billing** page in the sidebar. New workspaces subscribe to **Core Workspace ($99/yr)** with optional modular annual add-ons, or **White-Label ($299/mo or $2,990/yr)**. See [Plans & Pricing](/billing/plans/) for full plan details.
 
-Only the workspace **owner** can open Billing. Everyone else sees **Access Denied** and the text "Only workspace owners can access billing settings." If the 14-day trial has ended, a non-owner instead sees **Your 14-day full access ended** and is told to ask the owner to choose a lifetime plan.
+Only the workspace **owner** can open Billing. Everyone else sees **Access Denied** and the message "Only workspace owners can access billing settings." If the 14-day trial has ended, non-owners see **Your 14-day full access ended** and are prompted to ask the workspace owner to choose a plan.
 
-## What the page shows
+## What the Billing page shows
 
-While the trial is open, a banner shows how many days of full access are left, for example "14 days of full access remaining", plus "You have full access right now. Choose a lifetime plan to keep it."
+While your 14-day trial is active, a banner shows how many days of full access remain. No credit card is required during the trial.
 
-Usage is five counts:
+The usage summary shows five live counts:
 
 - **Active releases**
 - **Artists**
-- **Team seats**, with how many are used and how many are available
+- **Team seats**, showing how many are in use and how many are available
 - **Contacts**
-- **Storage**
+- **Storage**, showing current usage against your plan and storage add-ons
 
-A lifetime workspace also shows **Lifetime Access**. If the plan is the full plan, the line under it says you can add more seats anytime. If the workspace is still on an older tiered lifetime plan, it says you can upgrade to a higher tier or add seats.
+## Starting a Core subscription
 
-## Buying lifetime access
+1. Go to **Billing** in the sidebar.
+2. In the **Core Workspace ($99/yr)** builder, configure any modular add-ons you want right away:
+   - **Extra Team Seats**: +$49/yr per seat beyond the 2 included seats (up to 50 extra seats)
+   - **Royalties & Artist Portal**: +$290/yr for unlimited CSV royalty imports, split accounting, recoupment, branded statements, and the PIN-gated Artist Portal
+   - **+100 GB Audio Storage**: +$150/yr per 100 GB pack beyond the 5 GB included (up to 50 packs)
+3. Review the live annual total and click the checkout button to complete payment in Stripe.
+4. Once Stripe confirms payment, your Core plan and selected add-ons activate immediately.
 
-1. Go to **Billing**.
-2. In **Lifetime access: $49 per seat**, set how many seats you need. The picker starts at the current team size. The most you can buy in one checkout is 50. The total is the seat price times that number.
-3. Click **Get lifetime access**. Stripe checkout opens.
-4. After Stripe confirms payment, the workspace becomes a lifetime workspace on the full plan.
+All selected add-ons are bundled onto the same annual Stripe subscription so they renew together on one billing date.
 
-The panel says "Pay once, use it forever." One seat is one team member.
+## Managing modular add-ons (mid-year proration)
 
-If the workspace has more members than the number of seats you pick, Billing says everyone stays, and that you need a seat for each person before inviting more.
+Once your Core subscription is active, you can change your add-ons anytime without waiting for renewal.
 
-A workspace that still has a monthly subscription can buy these seats. That purchase cancels the Stripe subscription so the workspace is not billed monthly again.
+### Adding seats
 
-## Adding seats
+1. Open **Billing** and go to the active add-ons section.
+2. Adjust **Extra Team Seats** (+$49/yr per seat) up or down.
+3. Confirm the update.
 
-A workspace that already has lifetime access sees **Add seats** instead of the first-purchase panel:
+Stripe automatically prorates the change for the remaining time in your current billing year. External artists using Sign-Off, Asset Intake, or the Artist Portal and connected AI/MCP agents never consume seats.
 
-1. On **Billing**, find **Add seats**.
-2. Choose how many seats to add. The panel shows the price per seat, the new seat limit, and the total.
-3. Click **Buy seats** and finish Stripe checkout.
+If you reduce seats below your current member count, existing members stay in the workspace, and you will need to free up or add seats before inviting new team members.
 
-The seat limit updates after Stripe confirms the payment.
+### Toggling Royalties & Artist Portal
 
-## Adding storage
+1. Open **Billing** and toggle **Royalties & Artist Portal** (+$290/yr) on or off.
+2. Confirm the update.
 
-**Add storage** is on the same Billing page. A pack is 10 GB for $19, paid once, and it is added on top of the storage the plan already includes (1 GB per lifetime seat, or the included amount on an older tier). The badge says **One-time payment**. The description reads "Each pack adds 10GB for $19.00."
+Enabling it immediately unlocks distributor CSV imports, split accounting, recoupment, unlimited branded artist statements, and the PIN-gated Artist Portal, prorated for the rest of your annual billing period.
 
-1. On **Billing**, find **Add storage**.
-2. Set **Packs**. One checkout can include up to 50. **Pack size**, **Price per pack**, and **Total** update as you change the number. Two packs are $38.00 and add 20GB.
-3. Click **Buy storage** and finish Stripe checkout.
+### Adding storage
 
-Only the workspace owner can do this. **Buy storage** is enabled when the workspace has active lifetime access. On a trial, a locked workspace, or a monthly subscription the button is disabled, and the note says "Storage packs are available once this workspace has active lifetime access."
+1. Open **Billing** and adjust **+100 GB Audio Storage** packs (+$150/yr per pack, up to 50 packs).
+2. Confirm the update.
 
-When buying is allowed, the card also states what the chosen packs add and what is already included. One pack on a 2-seat workspace says "Adds 10GB to this workspace. 2GB is already included with the plan."
+Added storage stacks immediately on top of your included 5 GB (or 500 GB on White-Label), with Stripe prorating the charge for the remainder of your billing year. See [Storage packs](/billing/plans/#storage-packs) for more details.
 
-Details are on [Plans & Pricing](/billing/plans/#storage-packs).
+## Switching to White-Label
 
-## Older tiered lifetime plans
+To run ReleaseLoop under your own logo, accent color, custom domain, and custom email sending domain:
 
-If the workspace already owns Solo Lifetime, Label Lifetime, or Agency / Pro Lifetime, Billing shows any higher tier as an upgrade. The badge says **Upgrade your lifetime plan**. The price is the difference between the current plan and the new one, labeled "to upgrade". **Upgrade** opens Stripe checkout, and the higher tier is active once Stripe confirms the payment. See [Plans & Pricing](/billing/plans/#older-tiered-lifetime-plans).
+1. Open **Billing** and select the **White-Label** card.
+2. Choose **Monthly ($299/mo)** or **Annual ($2,990/yr, two months free)**.
+3. Complete Stripe checkout.
 
-Hitting a limit on one of those plans does not delete existing data. You cannot create new items past the limit until the workspace moves to a higher tier, or, for seats, until you buy more seats.
+White-Label automatically includes everything in Core plus Royalties & Artist Portal, 25 team seats, 500 GB storage, and full branding settings.
 
-## Older monthly subscriptions
+## Invoices, payment methods, and cancellation
 
-If the workspace is still on a monthly subscription, Billing shows **Manage subscription**. That opens the Stripe customer portal, where you can update the payment method, view invoices, or cancel. Canceling keeps access until the end of the billing period. Release metadata, artist profiles, contacts, and financials stay in the workspace. You can also switch to lifetime access by buying seats, as described above.
+Active subscribers can view invoices directly on the Billing page or click **Manage subscription** to open the **Stripe Customer Portal**, where you can:
+
+- Update your payment method and billing details
+- Download past invoices and receipts
+- Cancel automatic renewal
+
+If you cancel a subscription, your workspace keeps access until the end of the current paid billing period. Your release metadata, artist profiles, contacts, and financials remain stored in your workspace.
+
+## Grandfathered legacy plans
+
+### Legacy Lifetime workspaces
+
+Workspaces that previously purchased a lifetime plan (per-seat lifetime, Solo Lifetime, Label Lifetime, or Agency / Pro Lifetime) keep their original promised entitlements permanently. Billing displays your grandfathered lifetime status, seat allowance, and storage allowance.
+
+Legacy lifetime plans do not include the **White-Label** tier. If a legacy lifetime workspace wants White-Label branding, custom domains, and custom email sending, the owner can subscribe to the White-Label plan from **Billing**.
+
+### Legacy Monthly and Annual subscriptions
+
+Workspaces on retired recurring tiers (earlier Solo, Label, or Label Pro subscriptions) keep their current subscription active and can manage payment methods, view invoices, or cancel through **Manage subscription** (Stripe Customer Portal). You can also switch to **Core** or **White-Label** from Billing whenever you choose.

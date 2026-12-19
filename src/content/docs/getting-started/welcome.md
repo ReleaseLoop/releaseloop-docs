@@ -26,7 +26,7 @@ No more scattered spreadsheets for tracking distributor deadlines, royalty split
 - **Contacts** -- Your industry contact database and interaction tracking
 - **Templates & Calendar** -- Reusable release checklists and a calendar view of your schedule
 - **Team & Workspace** -- Inviting collaborators and configuring workspace settings
-- **Billing & Plans** -- Lifetime access at $49 per seat, adding seats, and older plans
+- **Billing & Plans** -- Modular Core pricing ($99/yr), annual add-ons, White-Label, and legacy plans
 - **Integrations** -- Spotify, Google Drive, and AI assistants (MCP)
 
 ## Next steps

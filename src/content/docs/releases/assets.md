@@ -46,6 +46,6 @@ This is ideal if your team already organizes assets in shared Drive folders. You
 
 ## Storage limits
 
-Lifetime access includes **1 GB per seat**, so a 3-seat workspace has 3 GB. During the 14-day trial, storage is unlimited. The workspace owner can add more from **Billing**. Each storage pack is 10 GB for $19, paid once, and that space is added on top of the included storage. See [Storage packs](/billing/plans/#storage-packs).
+Core ($99/yr) includes **5 GB** of storage (5 GB max file size), White-Label includes **500 GB**, and during the 14-day trial storage is unrestricted. The workspace owner can add **+100 GB Audio Storage** packs for **+$150/yr** each from **Billing**, prorated mid-year on the annual subscription. Legacy lifetime workspaces keep their original included storage and purchased storage packs. See [Storage packs](/billing/plans/#storage-packs).
 
 Your current storage usage is visible on the billing page. If you primarily use Google Drive for large files like master WAVs, the Drive integration lets you link those files without counting against your ReleaseLoop storage.

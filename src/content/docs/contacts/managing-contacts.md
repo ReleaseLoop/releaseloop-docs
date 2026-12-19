@@ -58,4 +58,4 @@ Contacts can be linked to specific releases, which ties your promo work directly
 
 ## Plan limits
 
-Lifetime access ($49 per seat) includes unlimited contacts. See [Plans & Pricing](/billing/plans/).
+Core ($99/yr) and White-Label include unlimited contacts. See [Plans & Pricing](/billing/plans/).

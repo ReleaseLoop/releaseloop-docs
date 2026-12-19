@@ -94,4 +94,4 @@ Artists can be deleted from their detail page, but only if they have no linked r
 
 ## Plan limits
 
-Lifetime access ($49 per seat) includes unlimited artists. See [Plans & Pricing](/billing/plans/).
+Core ($99/yr) and White-Label include unlimited artists. See [Plans & Pricing](/billing/plans/).

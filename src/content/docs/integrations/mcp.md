@@ -5,6 +5,10 @@ description: Connect ReleaseLoop to ChatGPT or Claude with a sign-in, or to Muse
 
 An AI assistant can read your ReleaseLoop workspace and create or update releases and tasks. It uses your account, so it can only see and change what you can.
 
+:::note
+AI assistant (MCP) integrations are included in **Core ($99/yr)**, **White-Label**, and the 14-day trial (as well as eligible grandfathered legacy plans). Connected AI assistants never consume team seats.
+:::
+
 ## Where to find it in ReleaseLoop
 
 Open [Settings, then Integrations](https://app.releaseloop.com/settings?tab=integrations). The Integrations tab has three sections, and the one you pick is kept in the page address:

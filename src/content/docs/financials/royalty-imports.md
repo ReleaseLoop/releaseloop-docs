@@ -6,7 +6,7 @@ description: Import royalty CSVs from DistroKid, TuneCore, CD Baby, and other di
 Distributors send you royalty statements as CSV files, but making sense of them -- especially across multiple distributors, hundreds of tracks, and several reporting periods -- is a headache. ReleaseLoop lets you import those CSVs directly and automatically matches each row to the right release and track so revenue shows up where it belongs.
 
 :::note
-Royalty imports are included with lifetime seats.
+Royalty imports are included with the **Royalties & Artist Portal** add-on (+$290/yr on Core), on **White-Label**, during the 14-day trial, and on eligible grandfathered legacy plans. See [Plans & Pricing](/billing/plans/).
 :::
 
 ## How it works

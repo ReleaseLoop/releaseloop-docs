@@ -48,7 +48,7 @@ The preview shows exactly how many rows will import, how many were skipped as du
 
 ## Plan limits
 
-Imports respect your plan's [contact limit](/contacts/managing-contacts/#plan-limits). Lifetime seats have no contact cap. On an older tiered plan that still has a cap, a file that is larger than the remaining space imports what will fit and leaves the rest out. The preview tells you how many were deferred. Raise the limit from Billing, then run the import again. Rows already imported are skipped as duplicates.
+Imports respect your plan's [contact limit](/contacts/managing-contacts/#plan-limits). Core ($99/yr) and White-Label workspaces have no contact cap. On an older grandfathered plan that still has a cap, a file that is larger than the remaining space imports what will fit and leaves the rest out. The preview tells you how many were deferred. Upgrade your plan from Billing, then run the import again. Rows already imported are skipped as duplicates.
 
 ## Tips
 
