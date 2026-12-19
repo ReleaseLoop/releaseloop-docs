@@ -1,64 +1,83 @@
 ---
 title: Plans & Pricing
-description: Choose Solo ($29/mo), Label ($69/mo), or Label Pro ($149/mo), or lock in 40% off forever on Annual plans with the Founding Label Offer.
+description: Modular annual pricing starting with Core at $99/yr, optional annual add-ons for seats, royalties, and storage, plus White-Label and grandfathered legacy plans.
 ---
 
-ReleaseLoop uses recurring monthly and annual subscriptions scaled to your roster and team: **Solo**, **Label**, and **Label Pro**. Annual billing saves 2 months compared to paying monthly, and the **Founding Label Offer** locks **40% off forever** on annual plans for the first 50 workspaces.
+ReleaseLoop uses transparent modular pricing. Start with **Core Workspace ($99/yr)** and add extra team seats, royalty accounting, or lossless audio storage only when your roster needs them. For agencies and multi-imprint labels that want their own brand and domain on every page, **White-Label** bundles everything under one plan.
 
-Every new workspace starts with **14 days of full access**. Sign-up asks for your name, email, and password and does not require a credit card. During those 14 days, the workspace has access to every feature with unlimited storage. When the trial ends, the workspace owner picks a plan on the **Billing** page.
+Every new workspace starts with a **14-day full-access trial**. Sign-up asks for your name, email, and password, with no credit card required. During those 14 days you can test every feature, including Royalties & Artist Portal, custom release templates, MCP AI integrations, and Google Drive. When the trial ends, the workspace owner picks a plan from **Billing**.
 
-## Comparing plans
+## Core Workspace ($99/yr)
 
-| Feature | Solo | Label *(Most Popular)* | Label Pro |
-|---|---|---|---|
-| **Best for** | Self-releasing artists & solo managers | Independent labels managing a full roster | Larger catalogs, agencies & multi-imprint labels |
-| **Monthly** | $29/mo | $69/mo | $149/mo |
-| **Annual** *(2 months free)* | $290/yr ($24.17/mo) | $690/yr ($57.50/mo) | $1,490/yr ($124.17/mo) |
-| **Founding Annual (40% off forever)** | $174/yr ($14.50/mo) | $414/yr ($34.50/mo) | $894/yr ($74.50/mo) |
-| **Team seats** | 1 | 5 | 15 |
-| **Artists** | 5 | 50 | Unlimited |
-| **Releases** | 25 | 250 | Unlimited |
-| **Contacts** | 250 | 2,500 | Unlimited |
-| **Public EPKs** | 5 | 50 | Unlimited |
-| **Storage** | 5 GB | 50 GB | 250 GB |
-| **Max file size** | 500 MB | 5 GB | 5 GB |
-| **Artist statements** | 3 per quarter | Unlimited + Artist Portal + Custom branding | Unlimited + Artist Portal + Custom branding |
-| **Royalty CSV imports** | Not included | Included | Included |
-| **Payout statements & tracking** | Not included | Not included | Included |
-| **Release templates** | Default template | Custom templates | Custom templates |
-| **Google Drive integration** | Not included | Included | Included |
-| **AI assistants (MCP)** | Not included | Included | Included |
-| **Priority support** | Standard | Standard | Included |
+Core is billed annually at **$99/yr** ($8.25/mo equivalent) and includes everything needed to run releases across a full roster.
 
-Every paid plan includes release planning, tasks and checklists, calendar feeds, two-way Artist Sign-Off and asset intake, shareable Delivery Packs, public EPKs, budget tracking, and the marketing planner.
+| | Core Workspace |
+|---|---|
+| **Price** | $99/yr (billed annually) |
+| **Included seats** | 2 team seats |
+| **External artists & AI agents** | Unlimited, always free |
+| **Artists** | Unlimited |
+| **Releases** | Unlimited |
+| **Contacts** | Unlimited |
+| **EPKs** | Unlimited |
+| **Audio storage** | 5 GB (5 GB max file size) |
+| **Integrations** | ChatGPT, Claude, Grok & Muse (MCP), Google Drive, Spotify |
 
-## Founding Label Offer
+Included in every Core Workspace:
 
-The first **50 workspaces** to subscribe on an annual plan lock in **40% off forever**:
+- Release planning, tasks, checklists, calendar, and cross-release timeline
+- Unlimited artists, releases, contacts, and public EPKs
+- Two-way Artist Sign-Off and Asset Intake
+- Distributor Delivery Packs and streamable Promo Packs
+- Custom release templates, marketing planner, and release budgets
+- AI assistant integrations via MCP (ChatGPT, Claude, Grok, and Muse)
+- Native Google Drive folder browsing and file linking
+- 2 team seats and 5 GB lossless storage (up to 5 GB per file)
 
-- **Solo Annual**: **$174/yr** ($14.50/mo, regular $290/yr)
-- **Label Annual**: **$414/yr** ($34.50/mo, regular $690/yr)
-- **Label Pro Annual**: **$894/yr** ($74.50/mo, regular $1,490/yr)
+External artists interacting with Sign-Off links, Asset Intake forms, or the Artist Portal never need a ReleaseLoop account and never consume a team seat. Connected AI/MCP assistants also never consume seats.
 
-Billing shows the live remaining spot count when Founding pricing is available and applies the discount automatically when you switch the billing toggle to **Annual** and check out.
+Royalty imports, split accounting, payout statements, and the PIN-gated Artist Portal are optional on Core via the **Royalties & Artist Portal** add-on below (and are unlocked automatically during your 14-day trial and on White-Label).
 
-## Add-ons
+## Modular annual add-ons
 
-Active **Solo**, **Label**, and **Label Pro** workspaces can add extra capacity anytime from the **Add-ons** section on Billing, billed on the same monthly or annual cycle as the plan:
+Core add-ons live on your annual Core Stripe subscription so everything renews together on one invoice. You can add, increase, decrease, or remove add-ons anytime from **Billing**. When you change add-ons mid-year, Stripe automatically prorates the difference for the remainder of your billing period.
 
-| Add-on | Monthly | Annual |
+| Add-on | Annual price | What it adds |
 |---|---|---|
-| **Extra Team Seat** | $10/mo | $100/yr |
-| **+100 GB Audio Storage** | $15/mo | $150/yr |
+| **Extra Team Seats** | +$49/yr per seat | Add A&R, marketing, or label managers (up to 50 extra seats in self-serve checkout). |
+| **Royalties & Artist Portal** | +$290/yr | Unlimited distributor CSV royalty imports, split accounting, recoupment, branded payout statements, and the PIN-gated Artist Portal. |
+| **+100 GB Audio Storage** | +$150/yr per pack | 100 GB of dedicated lossless audio storage per pack (up to 50 packs) for WAV masters, stems, and artwork. |
 
-## Grandfathered lifetime plans {#storage-packs}
+### Storage packs
 
-Self-serve lifetime seats ($49 per seat) and older tiered lifetime deals are no longer sold to new workspaces. Existing lifetime workspaces keep their full grandfathered plan, included seats, and access:
+Core includes **5 GB** of storage (5 GB max file size) and White-Label includes **500 GB**. If you store lossless WAV masters, stems, or high-resolution press packs directly in ReleaseLoop, add **+100 GB Audio Storage** packs at **+$150/yr** per pack from **Billing**. Purchased storage stacks on top of your plan's included storage.
 
-- **Full-access lifetime seats** keep unlimited artists, releases, contacts, and EPKs, plus 1 GB of storage per seat.
-- **Older tiered lifetime plans** (Solo Lifetime, Label Lifetime, Agency / Pro Lifetime) keep their existing plan entitlements and limits.
-- **Legacy 10 GB storage packs** remain available on Billing for grandfathered lifetime workspaces at **$19 one time** per 10 GB pack (up to 50 packs per checkout), added on top of the workspace's included storage.
+If your team already stores master audio in Google Drive, you can also link Drive files directly to releases without counting against your ReleaseLoop storage quota. See [Assets & Files](/releases/assets/) and [Managing Your Billing](/billing/subscription/#adding-storage).
+
+## White-Label ($299/mo or $2,990/yr)
+
+**White-Label** is built for record labels, management companies, and agencies that want ReleaseLoop running under their own brand, domain, and email sender.
+
+| | White-Label |
+|---|---|
+| **Price** | $299/mo or $2,990/yr (two months free on annual) |
+| **Included seats** | 25 team seats |
+| **Artists, releases, contacts, EPKs** | Unlimited |
+| **Royalties & Artist Portal** | Included |
+| **Audio storage** | 500 GB (5 GB max file size) |
+| **Branding** | Custom logo, brand name, accent color, custom domain, custom email sending domain, and zero ReleaseLoop branding |
+
+White-Label includes everything in Core plus the Royalties & Artist Portal module, 25 team seats, 500 GB of storage, and full white-label controls across the app, Artist Portal, Sign-Off links, Delivery/Promo Packs, EPKs, PDFs, and outgoing emails.
 
 ## Enterprise
 
-Need more than 15 seats, custom storage, or tailored onboarding for a distributor or large roster? Email [support@releaseloop.com](mailto:support@releaseloop.com?subject=ReleaseLoop%20Enterprise).
+Need more than 25 seats, distributor workflows, or bespoke catalog storage? Contact us at [support@releaseloop.com](mailto:support@releaseloop.com?subject=ReleaseLoop%20Enterprise) for custom volume pricing, dedicated catalog storage, and onboarding support.
+
+## Legacy Lifetime and Legacy Monthly plans
+
+Lifetime deals and the earlier tiered plans (Solo, Label, and Label Pro) are permanently retired for new sign-ups. Existing customers on legacy plans are grandfathered:
+
+- **Legacy Lifetime workspaces** (per-seat lifetime, Solo Lifetime, Label Lifetime, and Agency / Pro Lifetime) retain 100% of their original promised entitlements, including their seats, included storage, purchased one-time storage packs, and features. **White-Label is a separate subscription tier and is not included in legacy lifetime plans.**
+- **Legacy Monthly and Annual subscriptions** (earlier Solo, Label, and Label Pro recurring plans) keep renewing on their existing terms until you choose to switch plans or cancel via Billing.
+
+See [Managing Your Billing](/billing/subscription/) for step-by-step instructions on starting a subscription, managing add-ons, or handling a grandfathered plan.

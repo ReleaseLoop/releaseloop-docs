@@ -26,7 +26,7 @@ No more scattered spreadsheets for tracking distributor deadlines, royalty split
 - **Contacts** -- Your industry contact database and interaction tracking
 - **Templates & Calendar** -- Reusable release checklists and a calendar view of your schedule
 - **Team & Workspace** -- Inviting collaborators and configuring workspace settings
-- **Billing & Plans** -- Solo, Label, and Label Pro plans, Founding 40% Annual Lock, add-ons, and grandfathered lifetime accounts
+- **Billing & Plans** -- Modular Core pricing ($99/yr), annual add-ons, White-Label, and legacy plans
 - **Integrations** -- Spotify, Google Drive, and AI assistants (MCP)
 
 ## Next steps

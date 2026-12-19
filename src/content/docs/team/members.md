@@ -64,7 +64,7 @@ From **Settings**, then **Team**, the workspace owner can:
 
 ## Seat limits
 
-Included team seats depend on your plan: **1** on Solo, **5** on Label, and **15** on Label Pro (plus grandfathered lifetime seats on existing lifetime accounts). Active SaaS workspaces can add Extra Team Seat add-ons ($10/mo or $100/yr each) from **Billing**.
+Core ($99/yr) includes **2 team seats**, and extra team seats are **+$49/yr** each (prorated mid-year on your annual bill). White-Label includes **25 team seats**. External artists using Sign-Off, Asset Intake, or the Artist Portal and connected AI/MCP assistants are always free and never consume seats. Legacy lifetime workspaces retain their purchased seat allowance.
 
 When every seat is in use, **Invite Member** stays visible to the owner but shows **Team Member Limit Reached**, with a link to upgrade or add seats on Billing. See [Plans & Pricing](/billing/plans/).
 
